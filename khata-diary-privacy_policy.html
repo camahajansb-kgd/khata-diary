@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Khata Diary - Daily Profit</title>
+  <style>
+    :root {
+      --bg: #f4f6fb;
+      --card: #ffffff;
+      --text: #0f172a;
+      --muted: #475569;
+      --heading: #3730a3;
+      --sub: #1e293b;
+      --border: #e2e8f0;
+      --badge-bg: #dcfce7;
+      --badge-text: #166534;
+      --note-bg: #fef3c7;
+      --note-text: #92400e;
+      --note-border: #fcd34d;
+      --link: #1d4ed8;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0b1120;
+        --card: #111827;
+        --text: #f1f5f9;
+        --muted: #cbd5e1;
+        --heading: #a5b4fc;
+        --sub: #e2e8f0;
+        --border: #1e293b;
+        --badge-bg: #052e16;
+        --badge-text: #86efac;
+        --note-bg: #451a03;
+        --note-text: #fde68a;
+        --note-border: #b45309;
+        --link: #93c5fd;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      margin: 0;
+      padding: 18px;
+      line-height: 1.65;
+    }
+    .container {
+      max-width: 780px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 26px 24px;
+      box-shadow: 0 4px 18px rgba(15, 23, 42, 0.08);
+    }
+    .badge {
+      display: inline-block;
+      background: var(--badge-bg);
+      color: var(--badge-text);
+      font-weight: 700;
+      font-size: 12px;
+      padding: 5px 12px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+    }
+    h1 { color: var(--heading); font-size: 24px; line-height: 1.25; margin: 0 0 6px 0; }
+    .meta { font-size: 13px; color: var(--muted); margin: 0 0 18px 0; }
+    h2 { color: var(--sub); font-size: 17px; margin: 24px 0 8px 0; padding-bottom: 4px; border-bottom: 1px solid var(--border); }
+    p, li { font-size: 14px; color: var(--muted); }
+    ul { padding-left: 20px; margin: 8px 0 12px 0; }
+    li { margin-bottom: 6px; }
+    strong { color: var(--text); }
+    .note {
+      background: var(--note-bg);
+      color: var(--note-text);
+      border: 1px solid var(--note-border);
+      border-radius: 12px;
+      padding: 12px 14px;
+      font-size: 13px;
+      margin: 14px 0;
+    }
+    .note strong { color: var(--note-text); }
+    a { color: var(--link); }
+    footer {
+      margin-top: 26px;
+      padding-top: 14px;
+      border-top: 1px solid var(--border);
+      font-size: 12px;
+      color: var(--muted);
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <span class="badge">Local-First &bull; Offline Business Ledger &bull; No Ads or Tracking</span>
+    <h1>Privacy Policy</h1>
+    <p class="meta">
+      <strong>Application:</strong> Khata Diary - Daily Profit<br />
+      <strong>Effective Date:</strong> December 25, 2026<br />
+      <strong>Last Updated:</strong> December 25, 2026
+    </p>
+
+    <p>
+      This Privacy Policy explains how <strong>Khata Diary - Daily Profit</strong> (&ldquo;the App&rdquo;, &ldquo;we&rdquo;, &ldquo;us&rdquo;, or &ldquo;our&rdquo;) handles information when you use our Android mobile application. We are committed to protecting your privacy and giving you full control over your business records.
+    </p>
+
+    <h2>1. Local-First Data Storage (No Developer Servers)</h2>
+    <p>
+      Khata Diary - Daily Profit is built as an offline, local-first business accounting and inventory app. We do <strong>not</strong> operate cloud servers to collect, store, sell, or share your business data. There is no developer account creation, no cloud sign-in, no advertising SDK, and no third-party analytics tracking in the App.
+    </p>
+    <p>
+      All records you enter remain stored locally inside your device&rsquo;s private app storage (SQLite database via Android Room), including:
+    </p>
+    <ul>
+      <li>Company settings, business name, address, phone number, email, GSTIN/tax ID, currency, invoice/PO/SO prefixes, and custom logo</li>
+      <li>Inventory items, aliases, categories, FIFO stock batches, expiry dates, and bills of materials</li>
+      <li>Sales bills, sales orders, purchase entries, expenses, customer accounts, payment receipts, task reminders, and to-dos</li>
+      <li>App preferences such as theme selection (System, Light, or Dark), dismissed expiry alerts, and automatic backup folder settings</li>
+      <li>Optional images you choose to attach (company logo and expense bill photos), stored privately inside the App&rsquo;s internal directory</li>
+    </ul>
+    <p>
+      Android automatic cloud backup (<code>allowBackup</code>) is disabled so your local business database is not silently uploaded to third-party cloud backups without your action.
+    </p>
+
+    <h2>2. Optional App Lock &amp; Biometric Security</h2>
+    <p>
+      The App offers optional, off-by-default security features under <strong>Settings &rarr; Security / App Lock</strong>:
+    </p>
+    <ul>
+      <li><strong>Fingerprint / Biometric / Device Lock:</strong> Authentication is processed entirely by the Android operating system via AndroidX <code>BiometricPrompt</code>. The App never reads, accesses, collects, or stores your fingerprint, face data, or device lock PIN/pattern.</li>
+      <li><strong>Local Username &amp; Password:</strong> If enabled, your password is never stored in plain text. Only a salted cryptographic hash is stored in app-private preferences on your device, separate from exported JSON backups.</li>
+    </ul>
+
+    <h2>3. Subscriptions &amp; Google Play Billing</h2>
+    <p>
+      Khata Diary - Daily Profit may offer optional paid subscriptions (such as <strong>Khata Diary Pro</strong>, including monthly/yearly plans and eligible free trials) processed exclusively through <strong>Google Play Billing</strong>.
+    </p>
+    <ul>
+      <li>We do <strong>not</strong> collect, view, or store your credit/debit card details, UPI credentials, bank account numbers, or billing address.</li>
+      <li>Google Play handles payment processing and shares only limited subscription status information (such as product ID, purchase/renewal status, and purchase confirmation token) with the App so active subscriptions can be unlocked and restored.</li>
+      <li>Please review <a href="https://policies.google.com/privacy" rel="noopener noreferrer">Google&rsquo;s Privacy Policy</a> for details on how Google handles payment and Play Store account data.</li>
+    </ul>
+
+    <h2>4. Android Permissions Used</h2>
+    <ul>
+      <li><strong>Camera (<code>CAMERA</code>, Optional):</strong> Requested only when you tap to capture a photo of an expense bill inside the App. You may deny this permission and still use all other features.</li>
+      <li><strong>Vibration (<code>VIBRATE</code>):</strong> Used for optional reminder alert feedback.</li>
+      <li><strong>Biometric Hardware (<code>USE_BIOMETRIC</code> / <code>USE_FINGERPRINT</code>):</strong> Merged automatically by AndroidX Biometric and used only if you enable Fingerprint / Device Lock.</li>
+      <li><strong>Google Play Billing (<code>com.android.vending.BILLING</code>):</strong> Merged automatically by the Google Play Billing Library to support optional Pro subscriptions and Restore Purchases.</li>
+      <li><strong>No Broad Storage Permissions:</strong> The App does not request broad media or external storage permissions. Logo and bill photo selection uses the zero-permission Android Photo Picker, and backups/exports use Android&rsquo;s Storage Access Framework (SAF) only for files and folders you explicitly choose.</li>
+      <li><strong>No Internet Permission Declared:</strong> The App itself does not declare the <code>INTERNET</code> permission.</li>
+    </ul>
+
+    <h2>5. Exports, Backups &amp; Third-Party Sharing</h2>
+    <p>
+      When you export or share a PDF invoice, purchase order, Profit &amp; Loss report, Balance Sheet, CSV spreadsheet, or full JSON backup &mdash; or choose to share directly via WhatsApp or another installed app &mdash; the file is handed off through Android&rsquo;s secure <code>FileProvider</code>/share sheet strictly at your direction. Once shared outside the App, handling of that file is governed by the privacy policy of the receiving app or service (for example, WhatsApp or your chosen cloud drive).
+    </p>
+    <div class="note">
+      <strong>Important Notice on Backup Files:</strong> Manually exported and automatically scheduled JSON backups, CSV files, and PDF reports saved to device storage are <strong>not password-encrypted</strong> by the App. Please store exported backup files in a secure location and avoid sharing them publicly.
+    </div>
+
+    <h2>6. Data Retention &amp; Deletion</h2>
+    <p>
+      Because your data lives solely on your device, you control retention and deletion directly:
+    </p>
+    <ul>
+      <li>Deleted business records may be moved to in-app <strong>Restore Bins</strong> so you can recover them or permanently delete them.</li>
+      <li>You can permanently erase all local data, settings, and App Lock configuration at any time using <strong>Settings &rarr; Clear / Reset All Local Data</strong>.</li>
+      <li>Uninstalling the App permanently removes the App&rsquo;s private database and internal images from your device (it does not remove backups you manually exported to external folders).</li>
+      <li>To cancel or manage a Google Play subscription, open <strong>Google Play Store &rarr; Payments &amp; subscriptions</strong>.</li>
+    </ul>
+
+    <h2>7. Children&rsquo;s Privacy</h2>
+    <p>
+      Khata Diary - Daily Profit is intended for business accounting and is not directed at children under 13 (or the minimum age required in your jurisdiction). We do not knowingly collect personal information from children.
+    </p>
+
+    <h2>8. Changes to This Privacy Policy</h2>
+    <p>
+      We may update this Privacy Policy from time to time when new features are introduced. Updates will be reflected inside the App and at the hosted privacy policy URL (if published), with a revised &ldquo;Last Updated&rdquo; date above.
+    </p>
+
+    <h2>9. Contact Us</h2>
+    <p>
+      If you have questions or concerns about this Privacy Policy or how Khata Diary - Daily Profit handles data, please contact us at:<br />
+      <strong>Email:</strong> <a href="mailto:camahajansb@gmail.com">camahajansb@gmail.com</a>
+    </p>
+
+    <footer>
+      &copy; 2026 Khata Diary - Daily Profit. All local business records remain on your device.
+    </footer>
+  </main>
+</body>
+</html>
